@@ -1,0 +1,8 @@
+# Saved checkpoint folders & adapters
+gpt2-custom-lora/
+gpt2-custom-lora-final/
+
+# Python cache & environments
+__pycache__/
+*.pyc
+*.png
