@@ -2,7 +2,7 @@
 
 
 
-This repository demonstrates transfer learning and Parameter-Efficient Fine-Tuning (PEFT) on a 124M-parameter pre-trained GPT-2 model using Hugging Face `transformers`, `datasets`, and `peft`.
+This repository demonstrates transfer learning and Parameter-Efficient Fine-Tuning (PEFT) on a 124M-parameter pre-trained GPT-2 model using Hugging Face `transformers`, `datasets`, and `peft` on a budget constrained machine Nvidia MX330 GPU 2GB VRAM.
 
 
 
