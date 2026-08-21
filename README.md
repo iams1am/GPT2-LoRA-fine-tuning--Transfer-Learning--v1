@@ -6,7 +6,7 @@ This repository demonstrates transfer learning and Parameter-Efficient Fine-Tuni
 
 
 
-## Key Features \& Techniques
+## Key Features & Techniques
 
 * **Pre-trained Architecture:** GPT-2 (124 Million parameters) with Byte-Pair Encoding (BPE) subword tokenization.
 
