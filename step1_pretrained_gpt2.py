@@ -15,7 +15,7 @@ model = AutoModelForCausalLM.from_pretrained(MODEL_NAME).to(DEVICE)
 
 print("Model loaded successfully!\n")
 
-# --- DEMO 1: SUBWORD TOKENIZATION (BPE) IN ACTION ---
+# ---- DEMO 1: SUBWORD TOKENIZATION (BPE) IN ACTION ----
 prompt = "Artificial Intelligence will change the world by"
 
 # Encode converts string into Token IDs
